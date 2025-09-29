@@ -1,0 +1,246 @@
+/*
+Theme Name: Tabula Child
+Theme URI: http://tabula.bold-themes.com
+Description: Tabula Child Theme
+Author: Shahidul Islam
+Author URI: https://github.com/devShahidul
+Template: tabula
+Version: 1.0.0
+Text Domain: tabula-child
+*/
+
+/* Header style */
+@media screen and (min-width: 75.0125rem) {
+  .btMenuHorizontal .menuPort > nav > ul > li {
+    padding: 0 30px 0 0 !important;
+  }
+}
+
+@media screen and (max-width: 75rem) {
+  header.mainHeader .mainHeaderInner .menuHolder .menuPort nav {
+    margin-left: 0px !important;
+  }
+}
+
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item:not(.btNoImage):before {
+  display: none;
+}
+
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content {
+  padding: 1em 3em 1.5em 3em;
+  position: relative;
+  color: #02373b;
+}
+
+.btHeadingDash_balloon
+  .bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content:before {
+  color: #02373b;
+  top: 0.2em;
+}
+
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content
+  .bt_bb_latest_posts_item_meta
+  .bt_bb_latest_posts_item_date
+  a,
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content
+  .bt_bb_latest_posts_item_meta
+  .bt_bb_latest_posts_item_author
+  a,
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content
+  .bt_bb_latest_posts_item_meta
+  .bt_bb_latest_posts_item_comments
+  a,
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content
+  .bt_bb_latest_posts_item_meta
+  .bt_bb_latest_posts_item_category
+  ul.post-categories
+  li
+  a,
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content
+  .bt_bb_latest_posts_item_meta
+  .bt_bb_latest_posts_item_author
+  a,
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content
+  .bt_bb_latest_posts_item_title,
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item
+  .bt_bb_latest_posts_item_content
+  .bt_bb_latest_posts_item_title
+  a {
+  color: #02373b;
+}
+
+.bt_bb_latest_posts.latest-blog-posts-row .bt_bb_latest_posts_item_image {
+  display: none;
+}
+
+.bt_bb_latest_posts.latest-blog-posts-row
+  .bt_bb_latest_posts_item_image:has(> a > img[src^="http"]) {
+  display: block;
+}
+
+.promotional-banner {
+  top: 0;
+  left: 0;
+  right: 0;
+  position: fixed;
+  z-index: 10003;
+  height: 48px;
+  background: rgb(2, 55, 59);
+}
+
+.promotional-banner p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.home .btMenuVertical .btVerticalHeaderTop,
+.home .btVerticalHeaderTop,
+.home .btPageWrap .mainHeader {
+  top: 3rem !important;
+}
+
+.bt_bb_row_holder .bt_bb_column h1.bt_bb_headline_tag {
+  font-size: 34px;
+}
+
+.steps-card {
+  display: flex;
+  flex-direction: column;
+  box-shadow: none !important;
+}
+
+.steps-card .bt_bb_card_image {
+  height: clamp(9.375rem, 6.3068rem + 15.3409cqi, 17.8125rem);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.steps-card.bt_bb_title_size_small:not(
+    .bt_bb_image_position_background
+  ).bt_bb_card
+  .bt_bb_card_content {
+  padding: 2rem 1rem 1rem;
+}
+
+.quick-promo-steps-row
+  .bt_bb_row_inner_holder
+  .bt_bb_column_inner:first-child
+  .steps-card
+  .bt_bb_image {
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.steps-card .bt_bb_card_image .bt_bb_image {
+  max-width: clamp(9.375rem, 6.3068rem + 15.3409cqi, 17.8125rem);
+}
+
+.steps-card .bt_bb_card_image .bt_bb_image {
+  max-width: clamp(9.375rem, 6.3068rem + 15.3409cqi, 17.8125rem);
+}
+
+.books-grid-row
+  .bt_bb_columns_6.bt_bb_css_image_grid
+  .bt_bb_css_image_grid_content {
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+/* below 991px */
+@media only screen and (max-width: 61.9375rem) {
+  .books-grid-row
+    .bt_bb_columns_6.bt_bb_css_image_grid
+    .bt_bb_css_image_grid_content {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+/* below 768px */
+@media only screen and (max-width: 48rem) {
+  .books-grid-row
+    .bt_bb_columns_6.bt_bb_css_image_grid
+    .bt_bb_css_image_grid_content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Single blog page style */
+.single-post .btArticleHeadline {
+  --forground: #fff;
+  --background: #02373b;
+  background: var(--background, #02373b);
+  color: var(--forground, #fff);
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.single-post .btArticleHeadline .btArticleAuthor a,
+.single-post .btArticleHeadline .bt_bb_headline_subheadline,
+.single-post .btArticleHeadline .bt_bb_headline_subheadline a {
+  color: var(--forground, #fff);
+}
+
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btArticleDate:not(:last-child):after,
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btArticleAuthor:not(:last-child):after,
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btArticleComments:not(:last-child):after,
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btArticleCategories:not(:last-child):after,
+.btDarkSkin .btLightSkin .btArticleDate:not(:last-child):after,
+.btDarkSkin .btLightSkin .btArticleAuthor:not(:last-child):after,
+.btDarkSkin .btLightSkin .btArticleComments:not(:last-child):after,
+.btDarkSkin .btLightSkin .btArticleCategories:not(:last-child):after,
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btLightSkin
+  .btArticleDate:not(:last-child):after,
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btLightSkin
+  .btArticleAuthor:not(:last-child):after,
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btLightSkin
+  .btArticleComments:not(:last-child):after,
+.btLightSkin.single-post
+  .btArticleHeadline
+  .btLightSkin
+  .btArticleCategories:not(:last-child):after,
+.btLightSkin.single-post .btArticleHeadline .btArticleComments:before,
+.btDarkSkin.single-post
+  .btLightSkin
+  .btArticleHeadline
+  .btArticleComments:before,
+.btLightSkin.single-post
+  .btDarkSkin
+  .btLightSkin
+  .btArticleHeadline
+  .btArticleComments:before {
+  color: var(--forground, #fff);
+}
