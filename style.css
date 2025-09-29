@@ -22,6 +22,29 @@ Text Domain: tabula-child
   }
 }
 
+/* Latest blog posts */
+/* Below 991px */
+@media screen and (max-width: 61.9375rem) {
+    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:not(:last-child) {
+        flex-basis: 50%;
+        max-width: 50%;
+    }
+
+    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:last-child {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Below 767px */
+@media screen and (max-width: 47.9375rem) {
+    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:not(:last-child),
+    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:last-child {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+}
+
 .bt_bb_latest_posts.latest-blog-posts-row
   .bt_bb_latest_posts_item:not(.btNoImage):before {
   display: none;
