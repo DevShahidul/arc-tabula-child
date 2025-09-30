@@ -25,24 +25,25 @@ Text Domain: tabula-child
 /* Latest blog posts */
 /* Below 991px */
 @media screen and (max-width: 61.9375rem) {
-    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:not(:last-child) {
-        flex-basis: 50%;
-        max-width: 50%;
-    }
+  .bt_bb_columns_3.bt_bb_latest_posts
+    .bt_bb_latest_posts_item:not(:last-child) {
+    flex-basis: 50%;
+    max-width: 50%;
+  }
 
-    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:last-child {
-        flex-basis: 100%;
-        max-width: 100%;
-    }
+  .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:last-child {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
 }
 
 /* Below 767px */
 @media screen and (max-width: 47.9375rem) {
-    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:not(:last-child),
-    .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:last-child {
-        flex-basis: 100%;
-        max-width: 100%;
-    }
+  .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:not(:last-child),
+  .bt_bb_columns_3.bt_bb_latest_posts .bt_bb_latest_posts_item:last-child {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
 }
 
 .bt_bb_latest_posts.latest-blog-posts-row
@@ -203,6 +204,98 @@ Text Domain: tabula-child
     .bt_bb_columns_6.bt_bb_css_image_grid
     .bt_bb_css_image_grid_content {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Credibility Logos Row */
+.credentials-section
+  .bt_bb_css_image_grid
+  .bt_bb_css_image_grid_content
+  .bt_bb_css_image_grid_item
+  .bt_bb_css_image_grid_item_inner
+  .bt_bb_css_image_grid_item_inner_image
+  img {
+  object-fit: contain;
+}
+
+/*  =============== 
+  About page style 
+  ================= */
+
+.testimonial .bt_bb_column_content_inner {
+  position: relative;
+}
+
+.testimonial .bt_bb_floating_image {
+  margin-top: -16%;
+  width: 120%;
+  margin-left: -8%;
+}
+
+.thumb-300 {
+  max-width: 18.75rem;
+  image-rendering: pixelated;
+}
+
+.work-books-card .bt_bb_image img {
+  aspect-ratio: 1;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+/* ======================= 
+  E-Book portal page style
+  ======================== */
+.bt_bb_section.bt_bb_top_spacing_100 > .bt_bb_port {
+  display: flex;
+  justify-content: center;
+  width: 100% !important;
+  background: #e9e9e9;
+  padding: 60px 0px;
+  margin-top: 15px;
+}
+
+.ebook-portal-container ul.bt_bb_tabs_header {
+  display: flex;
+  flex-flow: column;
+}
+
+.ebook-portal-container ul.bt_bb_tabs_header li.on {
+  border-color: var(--accordion-secondary-color, black);
+  color: var(--accordion-secondary-color, black);
+  border-width: 1px;
+}
+
+.ebook-portal-container ul.bt_bb_tabs_header li:not(.on) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  opacity: 0.7;
+}
+
+.bt_bb_style_simple ul.bt_bb_tabs_header li.on {
+  border-color: #02373b;
+}
+
+.ebook-portal-container ul.bt_bb_tabs_header li span {
+  padding-left: 0;
+  padding-right: 0;
+  font-weight: 700;
+}
+
+.ebook-portal-container ul.bt_bb_tabs_header li:not(.on) span {
+  font-weight: 600;
+}
+
+/* Min width 991px */
+@media screen and (min-width: 61.9375rem) {
+  .ebook-portal-container .bt_bb_tabs {
+    display: flex;
+  }
+  .ebook-portal-container ul.bt_bb_tabs_header {
+    width: 33%;
+    padding-right: 3rem;
+  }
+  .ebook-portal-container .bt_bb_tabs_tabs {
+    width: 67%;
   }
 }
 
